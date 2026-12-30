@@ -1,6 +1,6 @@
 module github.com/3JoB/wintools/ab
 
-go 1.20
+go 1.22
 
 require (
 	github.com/3JoB/ulib v1.30.0
@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.2 // indirect
 	github.com/klauspost/compress v1.16.4 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
